@@ -482,6 +482,11 @@ nav a:hover {
     outline-offset: 4px;
 }
 
+.travel-number-video:focus-within {
+    outline: 3px solid var(--color-accent-strong);
+    outline-offset: 4px;
+}
+
 .travel-secondgrid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
