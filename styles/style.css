@@ -472,6 +472,16 @@ nav a:hover {
     display: block;
 }
 
+.travel-number-video a {
+    display: block;
+    border-radius: 10px;
+}
+
+.travel-number-video a:focus-visible {
+    outline: 3px solid var(--color-accent-strong);
+    outline-offset: 4px;
+}
+
 .travel-secondgrid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
